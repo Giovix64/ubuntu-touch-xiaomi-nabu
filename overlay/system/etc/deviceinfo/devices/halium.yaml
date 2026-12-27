@@ -22,3 +22,8 @@ nabu:
   MirAndroidPlatformClientEglFlush:
     - "!/usr/bin/unity8,!/usr/bin/lomiri,all"
   FilesystemEncryption: false
+
+  FlashlightBackend: sysfs
+  FlashlightSysfsPath: /sys/class/leds/led:torch_0/brightness
+  FlashlightSwitchPath: /sys/class/leds/led:switch_0/brightness
+  FlashlightSimpleEnableValue: 200

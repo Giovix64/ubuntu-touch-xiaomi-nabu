@@ -6,7 +6,7 @@ uso: tools/fetch-clicks.py
 import json, os, sys, urllib.request, hashlib
 
 APPS = ["openstore.openstore-team", "calculator.ubports", "clock.ubports", "filemanager.ubports",
-        "terminal.ubports", "gallery.ubports", "music.ubports", "calendar.ubports",
+        "terminal.ubports", "camera.ubports", "gallery.ubports", "music.ubports", "calendar.ubports",
         "weather.ubports"]  # docviewer: 206 MB, lasciato all OpenStore
 # framework presenti in /usr/share/click/frameworks su UT 24.04-2.x
 FRAMEWORKS = {"ubuntu-sdk-16.04", "ubuntu-sdk-20.04", "ubuntu-sdk-20.04.1",
